@@ -1,6 +1,6 @@
 # Win10min — Win 10 Minutes
 
-> Win10min is a gamified focus timer for iPhone and a separate Mac app available on the App Store. Completed focus sessions contribute to Roman progress. The apps have different features; progress, settings and purchases do not sync.
+> Win10min is a gamified focus timer for iPhone and a separate Mac app available on the App Store. On iPhone it blocks the apps you choose (for example Instagram or TikTok) with Apple Screen Time until each focus session ends; app blocking is part of Premium, sold as a monthly or yearly subscription or a one-time lifetime purchase. On Mac, Mac Pro hides selected app windows. Completed focus sessions contribute to Roman progress. The apps have different features; progress, settings and purchases do not sync.
 
 ## Official product information
 
