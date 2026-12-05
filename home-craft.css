@@ -1,7 +1,7 @@
 /* Homepage composition. Shared guide styles stay in mac-download.css. */
 :root{--bg:#0d0d0d;--surface:#151512;--ink:#f3e5c3;--muted:#bdb7a9;--gold:#c9a44c;--line:#363229;--page-width:1280px;--page-gutter:clamp(24px,4vw,56px);--section-space:clamp(64px,8vw,112px)}
 .wrap{width:min(var(--page-width),100%);padding-inline:var(--page-gutter)}
-.site-header{min-height:106px;gap:32px}.brand{display:inline-flex;align-items:center;gap:13px;font-size:27px;letter-spacing:-.025em;flex:none}.brand img{display:block;border-radius:10px;flex:none}.site-header nav{gap:28px}.site-header nav a{font-size:14px}.site-header nav a:last-child{display:none}
+.site-header{min-height:106px;gap:32px}.brand{display:inline-flex;align-items:center;gap:13px;font-size:27px;letter-spacing:-.025em;flex:none}.brand img{display:block;border-radius:10px;flex:none}.site-header nav{gap:28px}.site-header nav a{font-size:14px}
 .hero{min-height:620px;padding-block:64px 88px;overflow:visible;gap:28px;background:var(--bg)}
 .hero-copy,.hero-actions{width:43%;z-index:2}.hero h1{font-size:clamp(48px,5.2vw,68px);line-height:1.04;letter-spacing:-.035em;max-width:10ch}.hero .lead{margin-top:24px;font-size:18px;line-height:1.5;max-width:27ch}
 .emperor-film{width:73%;right:-6%;mix-blend-mode:lighten;isolation:auto;pointer-events:none}.film-stage{background:transparent;isolation:auto;overflow:visible}.film-stage img,.film-video{mix-blend-mode:normal}.film-controls{right:9%;bottom:10px;pointer-events:auto}.film-toggle{background:var(--bg)}

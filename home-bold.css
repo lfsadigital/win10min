@@ -67,3 +67,4 @@ html{scrollbar-color:#857143 #0d0d0d}
     font-size: 1rem;
   }
 }
+.hero .lead{font-size:16px}.closing .downloads{margin-top:0}.closing>div:last-child>a{color:var(--muted);font-size:14px}@media(min-width:901px){.closing>div:last-child{align-items:flex-end;gap:12px}}@media(max-width:900px){.hero .lead{font-size:15px}.closing>div:last-child{width:100%;gap:12px}.closing .downloads{display:grid;grid-template-columns:1fr;gap:10px;width:100%}.closing .download{min-width:0;font-size:14px;padding:12px}.closing .download .arrow{display:none}}
