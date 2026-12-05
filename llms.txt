@@ -14,6 +14,10 @@
 - [Mac focus timer setup](https://win10minutes.app/guides/mac-focus-timer/): App Store installation, optional ChatGPT planning, app hiding and troubleshooting.
 - [iPhone focus and App Limits setup](https://win10minutes.app/guides/iphone-focus-and-app-limits/): Screen Time permissions, focus sessions, Daily App Limits and purchase restoration.
 - [How to start a task you've been avoiding](https://win10minutes.app/guides/start-a-task-youve-been-avoiding/): the 10-minute rule step by step, with examples.
+- [Win10min guides](https://win10minutes.app/guides/): index of all Win10min guides.
+- [The talk that inspired Win10min](https://win10minutes.app/guides/the-talk-that-inspired-win10min/): how Stephen Duneier's TEDx talk inspired the idea of starting a big goal with a small action.
+- [Break down a goal into actionable steps](https://win10minutes.app/guides/break-down-goals/): turn a big goal into milestones and small actions.
+- [ADHD and task initiation](https://win10minutes.app/guides/adhd-task-initiation/): three practical ways to make the first step of a task smaller, with ADHD coping resources.
 - [Forest vs Win10min](https://win10minutes.app/compare/forest/): an honest comparison with sources, including where Forest is better.
 - [Forest app alternatives](https://win10minutes.app/guides/forest-alternatives/): Flora, Focus Friend, Focus Plant, Opal and Win10min compared.
 
