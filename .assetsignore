@@ -1,0 +1,15 @@
+.git
+.gitignore
+.DS_Store
+**/.DS_Store
+.assetsignore
+CNAME
+wrangler.jsonc
+wrangler.test.jsonc
+worker.mjs
+downloads
+scripts
+node_modules
+.wrangler
+*.md
+**/*.md
