@@ -1,0 +1,21 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "win10min-site",
+  "account_id": "b555ed6cfcea943c34fd2da2101b6511",
+  "compatibility_date": "2026-12-01",
+  "main": "worker.mjs",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "none",
+    "run_worker_first": true
+  },
+  "routes": [
+    { "pattern": "win10minutes.app", "custom_domain": true },
+    { "pattern": "www.win10minutes.app", "custom_domain": true }
+  ],
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": true }
+}
