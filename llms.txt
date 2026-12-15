@@ -27,7 +27,7 @@
 
 The iPhone app uses Apple Screen Time app blocking and includes empire campaigns, focus statistics and Arena. It is free to download with in-app purchases; local prices and included features are shown by Apple and the app.
 
-Win 10 Minutes for Mac requires Apple Silicon (M1 or newer) and macOS 26 or later. It supports app-window hiding and saves Roman progress. See the Mac focus timer setup guide for the optional Win10min Planner workflow. It does not block websites, lock applications, support Intel or Windows, or provide the iPhone Arena.
+Win 10 Minutes for Mac requires Apple Silicon (M1 or newer) and macOS 26 or later. It supports app-window hiding, website blocking during focus (both with Mac Pro) and saves Roman progress. See the Mac focus timer setup guide for the optional Win10min Planner workflow. It does not lock applications, support Intel or Windows, or provide the iPhone Arena.
 
 The timer records time, not proof of task completion. No medical outcomes, guaranteed productivity gains, rankings or review ratings are claimed here. Unreleased iPhone code is not a public feature specification.
 
